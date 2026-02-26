@@ -1,0 +1,17 @@
+# requirements.txt
+# Core
+torch>=2.1.0
+torchvision>=0.16.0
+# Image processing
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+albumentations>=1.3.1
+# Data
+pandas>=2.0.0
+numpy>=1.24.0
+# ML utilities
+scikit-learn>=1.3.0
+# Logging / cloud
+tensorboard>=2.14.0
+# Optional: GCS
+# google-cloud-storage>=2.10.0
